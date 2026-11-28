@@ -13,7 +13,7 @@ https://github.com/user-attachments/assets/fb8090bc-20cf-429f-bfed-7bf5d55e9711
 For each frame of the input video, the system produces:
 
 - **Green lines** over the detected left and right lane boundaries
-- **A live offset reading** in the top-left corner, for example `Centered offset=-16px`
+- **A live offset reading** in the top-left corner, for example `Centered offset=-17px`
 
 A negative offset means the vehicle is left of the lane centre. A positive offset means it is right of the centre. A value close to 0 means the vehicle is well centred.
 
