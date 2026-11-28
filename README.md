@@ -3,6 +3,10 @@
 A computer vision project that detects the left and right lane boundaries in road video, overlays them on every frame, and shows how far the vehicle is from the centre of the lane, in pixels.
 
 **Run it in Google Colab:** [Open the notebook](https://colab.research.google.com/drive/1bKmnnnnKcYBEP1-g-1LLKEJPGqKsFAVe?usp=sharing)
+# demo video
+https://github.com/user-attachments/assets/fb8090bc-20cf-429f-bfed-7bf5d55e9711 
+
+
 
 ## Output
 
